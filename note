@@ -1,0 +1,8 @@
+source .venv/bin/activate. to use the system py
+
+use this project_folder
+cd project_folder
+source .venv/bin/activate
+pip install -r requirements.txt
+python app.py
+

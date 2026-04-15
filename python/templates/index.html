@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flask App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🔥 Welcome to Flask App</h1>
+        <p>This is your Python Web Application</p>
+
+        <a href="/otp"><button>Generate OTP</button></a>
+
+        {% if otp %}
+            <h2>Your OTP: {{ otp }}</h2>
+        {% endif %}
+
+        <br><br>
+        <a href="/about">Go to About Page</a>
+    </div>
+
+</body>
+</html>
